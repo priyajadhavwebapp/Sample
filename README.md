@@ -37,12 +37,34 @@ Open http://localhost:8080
 
 ## Docker (local)
     docker build -t product-management-system .
-    docker run -p 8080:8080 product-management-system
+  docker run -p 8080:8080 product-management-system
 Open http://localhost:8080
 
 ## Deploy on Render
 1. Push this project to GitHub.
 2. Render dashboard -> New -> Web Service -> pick the repo -> Language: Docker -> Create.
+
+
+
+
+<img width="1912" height="897" alt="Screenshot 2026-12-06 185701" src="https://github.com/user-attachments/assets/573c0763-358b-4880-b144-7db9e50077d0" />
+
+
+
+<img width="1883" height="901" alt="Screenshot 2026-12-06 185911" src="https://github.com/user-attachments/assets/e99776db-8676-43d0-873b-b4eac42eec47" />
+
+
+<img width="1892" height="903" alt="Screenshot 2026-12-06 190003" src="https://github.com/user-attachments/assets/da36b8b2-4565-495f-9ac6-007477ce4336" />
+
+
+<img width="1917" height="897" alt="Screenshot 2026-12-06 190035" src="https://github.com/user-attachments/assets/a63be970-8dbe-4750-b10e-ce49581ae74d" />
+
+
+
+
+
+
+
    (or New -> Blueprint, which uses render.yaml)
 3. Render sets the PORT variable automatically; the app reads it.
 Note: free instances sleep after ~15 min idle, and in-memory data resets on every restart.
