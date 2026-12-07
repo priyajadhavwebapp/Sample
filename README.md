@@ -49,15 +49,19 @@ Open http://localhost:8080
 
 
 
+1.Dashboard
+
 <img width="1912" height="897" alt="Screenshot 2026-12-06 185701" src="https://github.com/user-attachments/assets/573c0763-358b-4880-b144-7db9e50077d0" />
 
 
+2.Adding the products
 
 <img width="1883" height="901" alt="Screenshot 2026-12-06 185911" src="https://github.com/user-attachments/assets/e99776db-8676-43d0-873b-b4eac42eec47" />
 
-
+3.Updating the product
 <img width="1892" height="903" alt="Screenshot 2026-12-06 190003" src="https://github.com/user-attachments/assets/da36b8b2-4565-495f-9ac6-007477ce4336" />
 
+4.Deleting the product
 
 <img width="1917" height="897" alt="Screenshot 2026-12-06 190035" src="https://github.com/user-attachments/assets/a63be970-8dbe-4750-b10e-ce49581ae74d" />
 
