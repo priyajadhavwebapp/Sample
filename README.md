@@ -38,7 +38,6 @@ Open http://localhost:8080
 ## Docker (local)
     docker build -t product-management-system .
   docker run -p 8080:8080 product-management-system
-Open http://localhost:8080
 
 ## Deploy on Render
 1. Push this project to GitHub.
