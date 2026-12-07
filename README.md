@@ -8,9 +8,6 @@ ProductID auto-increments from 1. Data resets when the app restarts.
 - Java 17+
 - Maven 3.8+  (no MySQL needed)
 
-## Run
-    mvn spring-boot:run
-Open http://localhost:8080
 
 ## Structure
 - controller/ProductController   REST endpoints (/api/v1/products ...)
@@ -58,8 +55,11 @@ Open http://localhost:8080
 
 <img width="1883" height="901" alt="Screenshot 2026-12-06 185911" src="https://github.com/user-attachments/assets/e99776db-8676-43d0-873b-b4eac42eec47" />
 
+
 3.Updating the product
+
 <img width="1892" height="903" alt="Screenshot 2026-12-06 190003" src="https://github.com/user-attachments/assets/da36b8b2-4565-495f-9ac6-007477ce4336" />
+
 
 4.Deleting the product
 
@@ -71,6 +71,4 @@ Open http://localhost:8080
 
 
 
-   (or New -> Blueprint, which uses render.yaml)
-3. Render sets the PORT variable automatically; the app reads it.
-Note: free instances sleep after ~15 min idle, and in-memory data resets on every restart.
+ 
